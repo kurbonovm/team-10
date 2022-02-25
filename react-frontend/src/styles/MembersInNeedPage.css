@@ -1,0 +1,24 @@
+.main-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.needs_met_unmet {
+    display: flex;
+    justify-content: space-around;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.met {
+    color: green;
+    font-size: 18px;
+
+}
+
+.unmet {
+    color: red;
+    font-size: 18px;
+}
