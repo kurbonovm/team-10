@@ -1,6 +1,4 @@
 
-
-
 ## Challenge statement
 ### Build an app that allow individuals to interact with their community and help find access to resources. While the app should broadly include the following functionally, please feel free to be as creative as possible in addressing the global goal. Feel free to leverage the wire frames as an example to what could be built in your unique app.  
 

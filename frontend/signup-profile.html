@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="index.css" />
+		<title>Register Form!</title>
+	</head>
+	<body>
+		<form class="register-form" action="/signup-profile">
+			<div class="title-logo">
+				<h1 class="button">Profile Setting</h1>
+			</div>
+			<label for="username"
+				>First name
+				<input class="form-input" type="text" id="firstname" name="firstname" />
+			</label>
+			<label for="lastname"
+				>Last name
+				<input class="form-input" type="text" id="lastname" name="lastname" />
+			</label>
+			<label for="location"
+				>Location
+				<input class="form-input" type="text" id="location" name="location" />
+			</label>
+			<div class="radio-buttons">
+                <h3 class="button">Community</h3>
+				<label for="advocate">Advocate
+					<input
+						type="radio"
+						value="Community Advocate"
+						name="member"
+					/> 
+                    </label
+				>Member
+				<label for="member">
+					<input
+						type="radio"
+						value="Community Member"
+						name="member"
+					/>
+				</label>
+			</div>
+			<label for="username"
+				>Username
+				<input class="form-input" type="text" id="username" name="username" />
+			</label>
+			<label for="email"
+				>Email
+				<input class="form-input" type="email" id="email" name="email" />
+			</label>
+			<input class="button" type="submit" value="Save and Continue" />
+		</form>
+	</body>
+	<script src="index.js"></script>
+</html>
