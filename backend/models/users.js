@@ -9,7 +9,8 @@ const userSchema = mongoose.Schema({
     Fname: str,
     Lname: str,
     location: str,
-    userType: str
+    userType: str,
+    resource: { type: mongoose.Types.ObjectId, ref: "Resource" }
 })
 
 module.exports = mongoose.model('User', userSchema);
