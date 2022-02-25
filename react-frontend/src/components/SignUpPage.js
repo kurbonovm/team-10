@@ -4,7 +4,7 @@ import '../styles/SignUpPage.css';
 export default function SignUpPage() {
     return (
         <div class="main-content">
-		<form class="register-form" action="/signup-profile">
+		<form class="register-form" action="/profile">
             <div class="title-logo">
                 <h1>Title</h1>
             </div>
