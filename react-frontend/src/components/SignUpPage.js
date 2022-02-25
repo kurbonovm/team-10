@@ -1,27 +1,79 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { useHistory } from 'react-router-dom';
 import '../styles/SignUpPage.css';
 
 export default function SignUpPage() {
+	const history = useHistory();
+	const [userName, setUserName] = useState();
+	const [password, setPassword] = useState();
+	const [email, setEmail] = useState();
+
+	const updateUserName = (e) => setUserName(e.target.value);
+	const updatePassword = (e) => setPassword(e.target.value);
+	const updateEmail = (e) => setEmail(e.target.value);
+
+	const onSubmit = async (e) => {
+		e.preventDefault();
+
+		const user = await fetch("http://localhost:9000/user/signup", {
+			method: "POST",
+			headers: {
+				'Content-Type': 'application/json',
+			},
+			body: JSON.stringify({
+				username: userName,
+				password: password,
+				email: email
+			})
+		});
+
+		const response = await user.json()
+
+		history.push("/profile", {
+			update: true,
+			email: email,
+			userName: userName
+		})
+	}
+
     return (
         <div class="main-content">
-		<form class="register-form" action="/profile">
-            <div class="title-logo">
-                <h1>Title</h1>
-            </div>
-			<label for="username"
-				>Username
-				<input type="text" id="username" name="username" />
-			</label>
-			<label for="password"
-				>Password
-				<input type="password" id="password" name="password" />
-			</label>
-			<label for="email"
-				>Email
-				<input type="email" id="email" name="email" />
-			</label>
-			<input class="button" type="submit" value="Sign up" />
-		</form>
+			<form class="register-form" action="/profile" onSubmit={onSubmit}>
+				<div class="title-logo">
+					<h1>Title</h1>
+				</div>
+				<label for="username"
+					>Username
+					<input
+					 	type="text"
+						id="username"
+						name="username"
+						value={userName}
+						onChange={(e) => updateUserName(e)}
+					/>
+				</label>
+				<label for="password"
+					>Password
+					<input
+						type="password"
+						id="password"
+						name="password"
+						value={password}
+						onChange={(e) => updatePassword(e)}
+					/>
+				</label>
+				<label for="email"
+					>Email
+					<input
+						type="email"
+						id="email"
+						name="email"
+						value={email}
+						onChange={(e) => updateEmail(e)}
+					/>
+				</label>
+				<input class="button" type="submit" value="Sign up" />
+			</form>
         </div>
     )
 }
