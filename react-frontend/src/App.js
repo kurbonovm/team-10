@@ -4,6 +4,7 @@ import LoginPage from './components/LoginPage';
 import SignUpPage from './components/SignUpPage';
 import ProfilePage from './components/ProfilePage';
 import HomePage from './components/HomePage';
+import MembersInNeedPage from './components/MembersInNeedPage';
 import NeedsPage from './components/NeedsPage';
 import SelectNeedPage from './components/SelectNeedPage';
 
@@ -26,6 +27,9 @@ function App() {
         <Route path='/home' exact={true}>
           <HomePage />
         </Route>
+        <Route path='/membersinneed' exact={true}>
+          <MembersInNeedPage />
+
         <Route path='/needs' exact={true}>
           <NeedsPage />
         </Route>
