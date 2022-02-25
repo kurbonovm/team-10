@@ -1,0 +1,18 @@
+.button {
+    background-color: orange;
+    border-radius: 50px;
+    color: white;
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    text-decoration: none;
+    width: fit-content;
+    cursor: pointer;
+}
+
+.home-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
