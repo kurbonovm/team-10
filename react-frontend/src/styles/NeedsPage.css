@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.container > p {
+    border-top: 2px solid gray;
+    padding: 15px 0;
+}
+
+.met {
+    color: green;
+}
+
+.unmet {
+    color: red;
+}

@@ -4,6 +4,7 @@ import LoginPage from './components/LoginPage';
 import SignUpPage from './components/SignUpPage';
 import ProfilePage from './components/ProfilePage';
 import HomePage from './components/HomePage';
+import NeedsPage from './components/NeedsPage';
 
 function App() {
   return (
@@ -23,6 +24,9 @@ function App() {
         </Route>
         <Route path='/home' exact={true}>
           <HomePage />
+        </Route>
+        <Route path='/needs' exact={true}>
+          <NeedsPage />
         </Route>
       </Switch>
     </BrowserRouter>
