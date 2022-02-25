@@ -12,7 +12,7 @@ export default function SignUpPage() {
 	const updatePassword = (e) => setPassword(e.target.value);
 	const updateEmail = (e) => setEmail(e.target.value);
 
-	const onSubmit = async (e) => {
+	const handleSignUp = async (e) => {
 		e.preventDefault();
 
 		const user = await fetch("http://localhost:9000/user/signup", {
@@ -29,16 +29,22 @@ export default function SignUpPage() {
 
 		const response = await user.json()
 
-		history.push("/profile", {
-			update: true,
-			email: email,
-			userName: userName
-		})
+		if (response) {
+			history.push("/profile", {
+				email: email,
+				userName: userName,
+				userId: response._id
+			})
+
+		} else {
+			setUserName("Something went wrong");
+			setPassword("Please try again");
+		}
 	}
 
     return (
         <div class="main-content">
-			<form class="register-form" action="/profile" onSubmit={onSubmit}>
+			<form class="register-form" action="/profile" onSubmit={handleSignUp}>
 				<div class="title-logo">
 					<h1>Title</h1>
 				</div>
