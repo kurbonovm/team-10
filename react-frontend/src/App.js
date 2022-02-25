@@ -1,0 +1,20 @@
+import { BrowserRouter, Route, Switch, Redirect } from 'react-router-dom';
+import LandingPage from './components/LandingPage';
+import LoginPage from './components/LoginPage';
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Switch>
+        <Route path='/' exact={true}>
+          <LandingPage />
+        </Route>
+        <Route path='/login' exact={true}>
+          <LoginPage />
+        </Route>
+      </Switch>
+    </BrowserRouter>
+  );
+}
+
+export default App;

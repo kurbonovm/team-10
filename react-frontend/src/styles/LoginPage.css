@@ -1,0 +1,7 @@
+.login-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 900px;
+    justify-content: center;
+    align-items: center;
+}
