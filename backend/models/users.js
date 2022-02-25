@@ -4,7 +4,7 @@ const str = { type: String }
 
 const userSchema = mongoose.Schema({
     username: strReq,
-    email: strReq,
+    email: str,
     password: strReq,
     Fname: str,
     Lname: str,
