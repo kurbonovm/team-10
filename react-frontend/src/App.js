@@ -29,7 +29,7 @@ function App() {
         </Route>
         <Route path='/membersinneed' exact={true}>
           <MembersInNeedPage />
-
+        </Route>
         <Route path='/needs' exact={true}>
           <NeedsPage />
         </Route>
