@@ -9,7 +9,7 @@ const userSchema = mongoose.Schema({
     Fname: str,
     Lname: str,
     location: str,
-    advocate: str
+    userType: str
 })
 
 module.exports = mongoose.model('User', userSchema);
