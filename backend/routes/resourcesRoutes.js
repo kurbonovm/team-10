@@ -1,5 +1,5 @@
 const express = require('express');
-const Resource = require('../models/Resources');
+const Resource = require('../models/resource');
 const router = express.Router();
 
 router.get("/", async (req, res) => {
