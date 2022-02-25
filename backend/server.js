@@ -1,9 +1,10 @@
 require('./db/mongoose')
-
 const express = require('express');
 const app = express();
 const cors = require('cors');
 const PORT = process.env.PORT || 9000;
+const userRouter = require("./routes/userRoutes")
+
 
 const urlArray = ['http://localhost:3000'];
 const corsOption = {
@@ -18,5 +19,6 @@ const corsOption = {
 
 app.use(cors(corsOption));
 app.use(express.json());
+app.use("/user", userRouter);
 
 app.listen(PORT, () => console.log(`Attack of the Git Clones listening on PORT: ${PORT}`));
