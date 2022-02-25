@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Switch, Redirect } from 'react-router-dom';
 import LandingPage from './components/LandingPage';
 import LoginPage from './components/LoginPage';
+import SignUpPage from './components/SignUpPage';
 
 function App() {
   return (
@@ -11,6 +12,9 @@ function App() {
         </Route>
         <Route path='/login' exact={true}>
           <LoginPage />
+        </Route>
+        <Route path='/signup' exact={true}>
+          <SignUpPage />
         </Route>
       </Switch>
     </BrowserRouter>

@@ -6,8 +6,8 @@ export default function LandingPage() {
         <div class="main-content">
             <h1>Insert Name Here</h1>
             <p>Description goes here</p>
-            <a class="button" href="/">Login</a>
-            <a class="button" href="/">Signup</a>
+            <a class="button" href="/login">Login</a>
+            <a class="button" href="/signup">Signup</a>
         </div>
     )
 }
