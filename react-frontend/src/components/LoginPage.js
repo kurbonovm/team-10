@@ -1,31 +1,28 @@
 import React, { useState } from "react";
-import { useHistory } from 'react-router-dom';
+import { useHistory } from "react-router-dom";
 import "../styles/LoginPage.css";
 
 export default function LoginPage() {
-  const history = useHistory();
+	const history = useHistory();
 	const [username, setUsername] = useState();
-  const [password, setPassword] = useState();
-  
-  const handleLogin = async (e) => {
-    e.preventDefault();
-    const login = await fetch("http://localhost:9000/user/login", {
+	const [password, setPassword] = useState();
+
+	const handleLogin = async (e) => {
+		e.preventDefault();
+		const login = await fetch("http://localhost:9000/user/login", {
 			method: "POST",
 			headers: {
-				'Content-Type': 'application/json',
+				"Content-Type": "application/json",
 			},
 			body: JSON.stringify({
-        username,
-        password
-			})
-    });
-    const userLogged = await login.json()
-    if(userLogged)
-      history.push("/home")
-    else 
-      history.push('/')
-    
-  }
+				username,
+				password,
+			}),
+		});
+		const userLogged = await login.json();
+		if (userLogged) history.push("/home");
+		else history.push("/");
+	};
 
 	return (
 		<div class="main-content">
